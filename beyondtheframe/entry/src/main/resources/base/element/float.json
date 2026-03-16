@@ -1,0 +1,59 @@
+{
+  "float": [
+    { "name": "page_text_font_size",        "value": "50fp" },
+
+    { "name": "toolbar_height",             "value": "52vp" },
+    { "name": "left_sidebar_width",         "value": "60vp" },
+    { "name": "right_panel_width",          "value": "280vp" },
+    { "name": "bottom_bar_height",          "value": "60vp" },
+
+    { "name": "tool_btn_size",              "value": "44vp" },
+    { "name": "tool_icon_size",             "value": "22vp" },
+    { "name": "panel_header_height",        "value": "44vp" },
+    { "name": "panel_tab_height",           "value": "40vp" },
+
+    { "name": "radius_small",               "value": "6vp" },
+    { "name": "radius_medium",              "value": "10vp" },
+    { "name": "radius_large",               "value": "16vp" },
+    { "name": "radius_xlarge",              "value": "24vp" },
+
+    { "name": "padding_xs",                 "value": "4vp" },
+    { "name": "padding_sm",                 "value": "8vp" },
+    { "name": "padding_md",                 "value": "12vp" },
+    { "name": "padding_lg",                 "value": "16vp" },
+    { "name": "padding_xl",                 "value": "24vp" },
+
+    { "name": "font_xs",                    "value": "10fp" },
+    { "name": "font_sm",                    "value": "12fp" },
+    { "name": "font_md",                    "value": "14fp" },
+    { "name": "font_lg",                    "value": "16fp" },
+    { "name": "font_xl",                    "value": "20fp" },
+    { "name": "font_xxl",                   "value": "28fp" },
+    { "name": "font_title",                 "value": "36fp" },
+
+    { "name": "layer_item_height",          "value": "56vp" },
+    { "name": "layer_thumbnail_size",       "value": "40vp" },
+    { "name": "history_item_height",        "value": "40vp" },
+
+    { "name": "slider_track_height",        "value": "4vp" },
+    { "name": "slider_thumb_size",          "value": "16vp" },
+
+    { "name": "glow_blur_radius",           "value": "12vp" },
+    { "name": "glow_spread",                "value": "2vp" },
+
+    { "name": "dialog_width",               "value": "420vp" },
+    { "name": "dialog_radius",              "value": "20vp" },
+
+    { "name": "color_swatch_size",          "value": "28vp" },
+    { "name": "color_wheel_size",           "value": "200vp" },
+
+    { "name": "project_card_width",         "value": "180vp" },
+    { "name": "project_card_height",        "value": "220vp" },
+    { "name": "project_card_radius",        "value": "16vp" },
+    { "name": "project_thumb_height",       "value": "140vp" },
+
+    { "name": "splash_logo_size",           "value": "120vp" },
+    { "name": "splash_title_size",          "value": "42fp" },
+    { "name": "splash_tagline_size",        "value": "16fp" }
+  ]
+}

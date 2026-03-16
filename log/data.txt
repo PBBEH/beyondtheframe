@@ -1,0 +1,7 @@
+  打开 Claude Code 后说：
+
+  "读取 D:\vibecoding\data\BeyondTheFrame_FixProgress.md，继续修复剩余 8 个文件的编译错误"
+
+  Claude 会直接从第13个文件开始，跳过已完成的部分。
+
+  祝出门顺利！🚀

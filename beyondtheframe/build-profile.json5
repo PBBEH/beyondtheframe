@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Jeshub\\.ohos\\config\\default_beyondtheframe_9p7ZZe_DNdbS-OlHjAX3KJtQ2eMSdCB6tmqd5saUyqY=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BF6044C74CDEAF860819CAA5F73BFA3AFD29A5A62A9094D6A02FCE785BDFEA71A045EE12ACB8CBA",
+          "profile": "C:\\Users\\Jeshub\\.ohos\\config\\default_beyondtheframe_9p7ZZe_DNdbS-OlHjAX3KJtQ2eMSdCB6tmqd5saUyqY=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Jeshub\\.ohos\\config\\default_beyondtheframe_9p7ZZe_DNdbS-OlHjAX3KJtQ2eMSdCB6tmqd5saUyqY=.p12",
+          "storePassword": "0000001B0E0194CC4A33803DB7E2F2FF62C679649C8DDC7A2BD406F079BA5F52570C9B19178B7590F8ED1F"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

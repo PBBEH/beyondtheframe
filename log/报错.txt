@@ -1,0 +1,17 @@
+hvigor ERROR: Failed :entry:default@PreviewCompileResource... 
+> hvigor ERROR: Tools execution failed.
+Error Code: 11211120
+Error: Resource Pack Error
+Error Message: The resource reference '$string:permission_read_media' is not defined. At file: D:\vibecoding\beyondtheframe\entry\.preview\default\intermediates\process_profile\default\module.json
+* Try the following:
+  > Check whether this resource is defined anywhere.
+> More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/restool
+	 Detail: Please check the message from tools.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 929 ms 
+
+Process finished with exit code -1

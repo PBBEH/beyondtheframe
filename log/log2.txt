@@ -1,0 +1,801 @@
+"D:\DevEco\DevEco Studio\tools\node\node.exe" "D:\DevEco\DevEco Studio\tools\hvigor\bin\hvigorw.js" --mode module -p product=default assembleHap --analyze=normal --parallel --incremental --daemon
+> hvigor UP-TO-DATE :entry:default@PreBuild...  
+> hvigor Finished :entry:default@CreateModuleInfo... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@GenerateMetadata...  
+> hvigor Finished :entry:default@ConfigureCmake... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@MergeProfile...  
+> hvigor UP-TO-DATE :entry:default@CreateBuildProfile...  
+> hvigor Finished :entry:default@PreCheckSyscap... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@GeneratePkgContextInfo...  
+> hvigor Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+> hvigor Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@MakePackInfo...  
+> hvigor Finished :entry:default@SyscapTransform... after 4 ms 
+> hvigor UP-TO-DATE :entry:default@ProcessProfile...  
+> hvigor UP-TO-DATE :entry:default@ProcessRouterMap...  
+> hvigor UP-TO-DATE :entry:default@ProcessShareConfig...  
+> hvigor Finished :entry:default@ProcessStartupConfig... after 3 ms 
+> hvigor Finished :entry:default@BuildNativeWithNinja... after 1 ms 
+> hvigor UP-TO-DATE :entry:default@ProcessResource...  
+> hvigor UP-TO-DATE :entry:default@GenerateLoaderJson...  
+> hvigor UP-TO-DATE :entry:default@ProcessLibs...  
+> hvigor Finished :entry:default@CompileResource... after 271 ms 
+> hvigor Finished :entry:default@DoNativeStrip... after 4 ms 
+> hvigor Finished :entry:default@BuildJS... after 7 ms 
+> hvigor Finished :entry:default@CacheNativeLibs... after 18 ms 
+> hvigor ERROR: Failed :entry:default@CompileArkTS... 
+> hvigor WARN: 
+1 WARN: ArkTS:WARN: For details about ArkTS syntax errors, see FAQs
+2 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:35:7
+ 'animateTo' has been deprecated.
+
+3 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:40:11
+ 'animateTo' has been deprecated.
+
+4 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:45:13
+ 'animateTo' has been deprecated.
+
+5 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:74:9
+ 'animateTo' has been deprecated.
+
+6 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:80:13
+ 'animateTo' has been deprecated.
+
+7 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:86:22
+ 'replaceUrl' has been deprecated.
+
+8 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:52:5
+ Function may throw exceptions. Special handling is required.
+
+9 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:52:12
+ 'pushUrl' has been deprecated.
+
+10 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:57:5
+ Function may throw exceptions. Special handling is required.
+
+11 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:57:18
+ 'showToast' has been deprecated.
+
+12 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:162:18
+ 'pushUrl' has been deprecated.
+
+13 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:385:5
+ Function may throw exceptions. Special handling is required.
+
+14 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:385:18
+ 'showToast' has been deprecated.
+
+15 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/ExportService.ets:82:44
+ 'packing' has been deprecated.
+
+16 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/TopToolbar.ets:34:18
+ 'back' has been deprecated.
+
+17 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:106:7
+ Function may throw exceptions. Special handling is required.
+
+18 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:106:20
+ 'showToast' has been deprecated.
+
+19 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:119:5
+ Function may throw exceptions. Special handling is required.
+
+20 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:119:18
+ 'showToast' has been deprecated.
+
+21 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:145:5
+ Function may throw exceptions. Special handling is required.
+
+22 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:145:18
+ 'showToast' has been deprecated.
+
+23 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:35:33
+ 'back' has been deprecated.
+
+24 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:99:26
+ 'showToast' has been deprecated.
+
+25 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:105:26
+ 'showDialog' has been deprecated.
+
+26 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:114:30
+ 'showToast' has been deprecated.
+
+27 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:120:26
+ 'showToast' has been deprecated.
+
+28 WARN: ArkTS:WARN File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:129:26
+ 'showToast' has been deprecated.
+
+> hvigor ERROR: ArkTS Compiler Error
+1 ERROR: 10605099 ArkTS Compiler Error
+Error Message: It is possible to spread only arrays or classes derived from arrays into the rest parameter or array literals (arkts-no-spread) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/LayerModel.ets:136:26
+
+
+2 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/LayerModel.ets:138:51
+
+
+3 ERROR: 10605099 ArkTS Compiler Error
+Error Message: It is possible to spread only arrays or classes derived from arrays into the rest parameter or array literals (arkts-no-spread) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/LayerModel.ets:138:53
+
+
+4 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/LayerModel.ets:143:12
+
+
+5 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/ProjectModel.ets:121:11
+
+
+6 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/ProjectModel.ets:158:12
+
+
+7 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/ProjectModel.ets:164:15
+
+
+8 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/ProjectModel.ets:173:37
+
+
+9 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/models/ProjectModel.ets:180:43
+
+
+10 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/viewmodel/EditorState.ets:285:22
+
+
+11 ERROR: 10605091 ArkTS Compiler Error
+Error Message: Destructuring parameter declarations are not supported (arkts-no-destruct-params) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SplashPage.ets:70:20
+
+
+12 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:50:36
+
+
+13 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:58:31
+
+
+14 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:82:48
+
+
+15 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:86:18
+
+
+16 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:86:90
+
+
+17 ERROR: 10605008 ArkTS Compiler Error
+Error Message: Use explicit types instead of "any", "unknown" (arkts-no-any-unknown) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:98:13
+
+
+18 ERROR: 10605152 ArkTS Compiler Error
+Error Message: 'Function.apply', 'Function.call' are not supported (arkts-no-func-apply-call) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:98:58
+
+
+19 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:149:14
+
+
+20 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:61:60
+
+
+21 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:81:10
+
+
+22 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:84:60
+
+
+23 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:96:10
+
+
+24 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:104:60
+
+
+25 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:120:10
+
+
+26 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:123:60
+
+
+27 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:135:10
+
+
+28 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:147:4
+
+
+29 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:159:10
+
+
+30 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:182:4
+
+
+31 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:185:10
+
+
+32 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:193:86
+
+
+33 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:200:87
+
+
+34 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:208:83
+
+
+35 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:211:10
+
+
+36 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:248:4
+
+
+37 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:250:26
+
+
+38 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:251:10
+
+
+39 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:271:9
+
+
+40 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:277:9
+
+
+41 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:278:9
+
+
+42 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:296:9
+
+
+43 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/ColorUtils.ets:297:9
+
+
+44 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:55:58
+
+
+45 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:57:25
+
+
+46 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:58:10
+
+
+47 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:176:4
+
+
+48 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:177:40
+
+
+49 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:181:10
+
+
+50 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:191:4
+
+
+51 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:192:40
+
+
+52 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/utils/MathUtils.ets:196:10
+
+
+53 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:219:58
+
+
+54 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:223:14
+
+
+55 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:227:32
+
+
+56 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:229:12
+
+
+57 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:346:70
+
+
+58 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:368:24
+
+
+59 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:393:56
+
+
+60 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:394:37
+
+
+61 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:395:14
+
+
+62 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:396:9
+
+
+63 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:397:9
+
+
+64 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:398:9
+
+
+65 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:400:15
+
+
+66 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:401:9
+
+
+67 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:402:9
+
+
+68 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:403:9
+
+
+69 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:405:13
+
+
+70 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:406:9
+
+
+71 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:407:9
+
+
+72 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:408:9
+
+
+73 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:410:13
+
+
+74 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:411:9
+
+
+75 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:412:9
+
+
+76 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:413:9
+
+
+77 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/ExportService.ets:143:20
+
+
+78 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/ExportService.ets:148:13
+
+
+79 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:463:11
+
+
+80 ERROR: 10605074 ArkTS Compiler Error
+Error Message: Destructuring variable declarations are not supported (arkts-no-destruct-decls) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/LayerPanel.ets:197:11
+
+
+81 ERROR: 10605008 ArkTS Compiler Error
+Error Message: Use explicit types instead of "any", "unknown" (arkts-no-any-unknown) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/LayerPanel.ets:198:11
+
+
+82 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/AdjustmentPanel.ets:38:21
+
+
+83 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/AdjustmentPanel.ets:55:21
+
+
+84 ERROR: 10605008 ArkTS Compiler Error
+Error Message: Use explicit types instead of "any", "unknown" (arkts-no-any-unknown) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/AdjustmentPanel.ets:269:26
+
+
+85 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:33:21
+
+
+86 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:41:21
+
+
+87 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/HistoryPanel.ets:38:65
+
+
+88 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/HistoryPanel.ets:53:20
+
+
+89 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:29:27
+
+
+90 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:29:129
+
+
+91 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:30:5
+
+
+92 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:31:5
+
+
+93 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:32:5
+
+
+94 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:33:5
+
+
+95 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:34:5
+
+
+96 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:35:5
+
+
+97 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:62:40
+
+
+98 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:83:18
+
+
+99 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:28:27
+
+
+100 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:28:74
+
+
+101 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:29:3
+
+
+102 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:30:3
+
+
+103 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:31:3
+
+
+104 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:32:3
+
+
+105 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:33:3
+
+
+106 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:183:45
+
+
+107 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/EditorPage.ets:208:22
+
+
+108 ERROR: 10605043 ArkTS Compiler Error
+Error Message: Array literals must contain elements of only inferrable types (arkts-no-noninferrable-arr-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:53:31
+
+
+109 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:54:13
+
+
+110 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:60:13
+
+
+111 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:176:40
+
+
+112 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:179:29
+
+
+113 ERROR: 10605040 ArkTS Compiler Error
+Error Message: Object literals cannot be used as type declarations (arkts-no-obj-literals-as-types) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:181:17
+
+
+114 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Conversion of type 'object' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:101:12
+
+
+115 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Conversion of type 'object' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:110:9
+
+
+116 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Conversion of type 'object' to type 'string' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:112:20
+
+
+117 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Conversion of type 'object' to type 'number' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:116:27
+
+
+118 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Conversion of type 'object' to type 'number' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:117:28
+
+
+119 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Conversion of type 'object' to type 'number' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/FileService.ets:137:34
+
+
+120 ERROR: 10505001 ArkTS Compiler Error
+Error Message: No overload matches this call.
+  Overload 1 of 2, '(value?: { fingers?: number; repeat?: boolean; duration?: number; }): LongPressGestureInterface', gave the following error.
+    Argument of type '{ minDuration: number; }' is not assignable to parameter of type '{ fingers?: number; repeat?: boolean; duration?: number; }'.
+      Object literal may only specify known properties, but 'minDuration' does not exist in type '{ fingers?: number; repeat?: boolean; duration?: number; }'. Did you mean to write 'duration'?
+  Overload 2 of 2, '(options?: LongPressGestureHandlerOptions): LongPressGestureInterface', gave the following error.
+    Argument of type '{ minDuration: number; }' is not assignable to parameter of type 'LongPressGestureHandlerOptions'.
+      Object literal may only specify known properties, but 'minDuration' does not exist in type 'LongPressGestureHandlerOptions'. Did you mean to write 'duration'? At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlowButton.ets:88:28
+
+
+121 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'size' in type 'IconButton' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: SizeOptions) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlowButton.ets:114:9
+
+
+122 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'LengthUnit'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:82:75
+
+
+123 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'LengthUnit'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:82:118
+
+
+124 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'fontSize' does not exist on type 'SelectAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:190:22
+
+
+125 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'justifyContent' does not exist on type 'StackAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:298:8
+
+
+126 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:311:10
+
+
+127 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvas' is not assignable to parameter of type 'PixelMap | ImageBitmap'.
+  Property 'close' is missing in type 'OffscreenCanvas' but required in type 'ImageBitmap'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:106:25
+
+
+128 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvas' is not assignable to parameter of type 'PixelMap | ImageBitmap'.
+  Property 'close' is missing in type 'OffscreenCanvas' but required in type 'ImageBitmap'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:164:28
+
+
+129 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvas' is not assignable to parameter of type 'PixelMap | ImageBitmap'.
+  Property 'close' is missing in type 'OffscreenCanvas' but required in type 'ImageBitmap'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:192:25
+
+
+130 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvas' is not assignable to parameter of type 'PixelMap | ImageBitmap'.
+  Property 'close' is missing in type 'OffscreenCanvas' but required in type 'ImageBitmap'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:364:22
+
+
+131 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'LengthUnit'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:308:73
+
+
+132 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'LengthUnit'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:308:116
+
+
+133 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:552:12
+
+
+134 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'SCALE_TO_FILL' does not exist on type 'typeof ScaleMode'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/ExportService.ets:69:36
+
+
+135 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/TopToolbar.ets:44:12
+
+
+136 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'justifyContent' does not exist on type 'StackAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/LeftToolbar.ets:211:8
+
+
+137 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'fingers' does not exist on type 'GestureEvent'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:147:27
+
+
+138 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:412:18
+
+
+139 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:427:21
+
+
+140 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:438:18
+
+
+141 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:450:7
+
+
+142 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'require'. Did you mean 'Require'? At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:463:27
+
+
+143 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:499:25
+
+
+144 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:501:22
+
+
+145 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:509:25
+
+
+146 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:511:22
+
+
+147 ERROR: 10905237 ArkTS Compiler Error
+Error Message: The struct name cannot contain reserved tag name: 'Divider'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:105:15
+
+
+148 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'margin' in type 'Divider' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: Length | Padding | LocalizedPadding) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:109:9
+
+
+149 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'width' in type 'NumericInput' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: Length): CommonAttribute; (widthValue: Length | LayoutPolicy): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:224:9
+
+
+150 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxHeight' does not exist on type 'ScrollAttribute'. Did you mean 'height'? At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/LayerPanel.ets:172:8
+
+
+151 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'require'. Did you mean 'Require'? At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/LayerPanel.ets:197:34
+
+
+152 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'brightness' in type 'ColorWheel' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: number): CommonAttribute; (brightness: number): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/ColorWheel.ets:13:9
+
+
+153 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'size' in type 'ColorWheel' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: SizeOptions) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/ColorWheel.ets:15:9
+
+
+154 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'size' in type 'ColorSwatch' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: SizeOptions) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/ColorWheel.ets:227:9
+
+
+155 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'brightness' in type 'ColorPanel' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: number): CommonAttribute; (brightness: number): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/ColorPanel.ets:31:10
+
+
+156 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/AdjustmentPanel.ets:349:18
+
+
+157 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'LengthUnit'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:53:72
+
+
+158 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Cannot find name 'LengthUnit'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:53:114
+
+
+159 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:277:10
+
+
+160 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'scale' in type 'ExportDialog' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: ScaleOptions): CommonAttribute; (options: ScaleOptions): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:20:10
+
+
+161 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'justifyContent' does not exist on type 'StackAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:107:20
+
+
+162 ERROR: 10905209 ArkTS Compiler Error
+Error Message: Only UI component syntax can be written here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/TopToolbar.ets:268:5
+
+
+163 ERROR: 10905209 ArkTS Compiler Error
+Error Message: Only UI component syntax can be written here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/ColorPanel.ets:208:5
+
+
+164 ERROR: 10905227 ArkTS Compiler Error
+Error Message: The struct 'Divider' cannot have the same name as the built-in component 'Divider'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:105:14
+
+
+COMPILE RESULT:FAIL {ERROR:165 WARN:28}
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 10 s 589 ms 
+
+Process finished with exit code -1

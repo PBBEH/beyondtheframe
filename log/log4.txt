@@ -1,0 +1,62 @@
+ ERROR: ArkTS Compiler Error
+1 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'LengthMetrics' only refers to a type, but is being used as a value here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:82:56
+
+
+2 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'LengthMetrics' only refers to a type, but is being used as a value here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:82:85
+
+
+3 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'CanvasRenderingContext2D' is not assignable to parameter of type 'OffscreenCanvasRenderingContext2D'.
+  Property 'transferToImageBitmap' is missing in type 'CanvasRenderingContext2D' but required in type 'OffscreenCanvasRenderingContext2D'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/RenderEngine.ets:124:24
+
+
+4 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'LengthMetrics' only refers to a type, but is being used as a value here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:314:54
+
+
+5 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'LengthMetrics' only refers to a type, but is being used as a value here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:314:83
+
+
+6 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'CanvasRenderingContext2D' is not assignable to parameter of type 'OffscreenCanvasRenderingContext2D'.
+  Property 'transferToImageBitmap' is missing in type 'CanvasRenderingContext2D' but required in type 'OffscreenCanvasRenderingContext2D'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:83:17
+
+
+7 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'CanvasRenderingContext2D' is not assignable to parameter of type 'OffscreenCanvasRenderingContext2D'.
+  Property 'transferToImageBitmap' is missing in type 'CanvasRenderingContext2D' but required in type 'OffscreenCanvasRenderingContext2D'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:99:17
+
+
+8 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'CanvasRenderingContext2D' is not assignable to parameter of type 'OffscreenCanvasRenderingContext2D'.
+  Property 'transferToImageBitmap' is missing in type 'CanvasRenderingContext2D' but required in type 'OffscreenCanvasRenderingContext2D'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:267:16
+
+
+9 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'CanvasRenderingContext2D' is not assignable to parameter of type 'OffscreenCanvasRenderingContext2D'.
+  Property 'transferToImageBitmap' is missing in type 'CanvasRenderingContext2D' but required in type 'OffscreenCanvasRenderingContext2D'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:273:9
+
+
+10 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'CanvasRenderingContext2D' is not assignable to parameter of type 'OffscreenCanvasRenderingContext2D'.
+  Property 'transferToImageBitmap' is missing in type 'CanvasRenderingContext2D' but required in type 'OffscreenCanvasRenderingContext2D'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:285:9
+
+
+11 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'LengthMetrics' only refers to a type, but is being used as a value here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:58:54
+
+
+12 ERROR: 10505001 ArkTS Compiler Error
+Error Message: 'LengthMetrics' only refers to a type, but is being used as a value here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:58:82
+
+
+COMPILE RESULT:FAIL {ERROR:13 WARN:27}
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 4 s 592 ms 

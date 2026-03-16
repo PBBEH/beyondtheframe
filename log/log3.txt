@@ -1,0 +1,181 @@
+> hvigor ERROR: ArkTS Compiler Error
+1 ERROR: 10605150 ArkTS Compiler Error
+Error Message: "import" statements after other statements are not allowed (arkts-no-misplaced-imports) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/viewmodel/EditorState.ets:18:1
+
+
+2 ERROR: 10605150 ArkTS Compiler Error
+Error Message: "import" statements after other statements are not allowed (arkts-no-misplaced-imports) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/viewmodel/EditorState.ets:19:1
+
+
+3 ERROR: 10605150 ArkTS Compiler Error
+Error Message: "import" statements after other statements are not allowed (arkts-no-misplaced-imports) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/viewmodel/EditorState.ets:20:1
+
+
+4 ERROR: 10605150 ArkTS Compiler Error
+Error Message: "import" statements after other statements are not allowed (arkts-no-misplaced-imports) At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/viewmodel/EditorState.ets:21:1
+
+
+5 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Type 'number' is not assignable to type 'LengthMetrics'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:82:50
+
+
+6 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Type 'number' is not assignable to type 'LengthMetrics'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/NewCanvasDialog.ets:82:60
+
+
+7 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Type 'number' is not assignable to type 'LengthMetrics'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:314:48
+
+
+8 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Type 'number' is not assignable to type 'LengthMetrics'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:314:58
+
+
+9 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/HomePage.ets:563:12
+
+
+10 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'SCALE_TO_FILL' does not exist on type 'typeof ScaleMode'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/services/ExportService.ets:74:36
+
+
+11 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/TopToolbar.ets:44:12
+
+
+12 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'justifyContent' does not exist on type 'StackAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/LeftToolbar.ets:211:8
+
+
+13 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'fingers' does not exist on type 'GestureEvent'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:148:27
+
+
+14 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:413:18
+
+
+15 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:428:21
+
+
+16 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:439:18
+
+
+17 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:451:7
+
+
+18 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:499:25
+
+
+19 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:501:22
+
+
+20 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:509:25
+
+
+21 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Argument of type 'OffscreenCanvasRenderingContext2D' is not assignable to parameter of type 'CanvasRenderingContext2D'.
+  Type 'OffscreenCanvasRenderingContext2D' is missing the following properties from type 'CanvasRenderingContext2D': height, width, canvas, startImageAnalyzer, and 3 more. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/canvas/MainCanvas.ets:511:22
+
+
+22 ERROR: 10905237 ArkTS Compiler Error
+Error Message: The struct name cannot contain reserved tag name: 'Divider'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:105:15
+
+
+23 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'margin' in type 'Divider' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: Length | Padding | LocalizedPadding) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:109:9
+
+
+24 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'width' in type 'NumericInput' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: Length): CommonAttribute; (widthValue: Length | LayoutPolicy): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:224:9
+
+
+25 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxHeight' does not exist on type 'ScrollAttribute'. Did you mean 'height'? At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/LayerPanel.ets:172:8
+
+
+26 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'brightness' in type 'ColorWheel' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: number): CommonAttribute; (brightness: number): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/ColorWheel.ets:13:9
+
+
+27 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'size' in type 'ColorWheel' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: SizeOptions) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/ColorWheel.ets:15:9
+
+
+28 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'size' in type 'ColorSwatch' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '(value: SizeOptions) => CommonAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/ColorWheel.ets:227:9
+
+
+29 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'brightness' in type 'ColorPanel' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: number): CommonAttribute; (brightness: number): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/ColorPanel.ets:31:10
+
+
+30 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/AdjustmentPanel.ets:356:18
+
+
+31 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Type 'number' is not assignable to type 'LengthMetrics'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:58:48
+
+
+32 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Type 'number' is not assignable to type 'LengthMetrics'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:58:57
+
+
+33 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'maxWidth' does not exist on type 'TextAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/BrushPanel.ets:282:10
+
+
+34 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'scale' in type 'ExportDialog' is not assignable to the same property in base type 'CustomComponent'.
+  Type 'number' is not assignable to type '{ (value: ScaleOptions): CommonAttribute; (options: ScaleOptions): CommonAttribute; }'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:28:10
+
+
+35 ERROR: 10505001 ArkTS Compiler Error
+Error Message: Property 'justifyContent' does not exist on type 'StackAttribute'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/dialogs/ExportDialog.ets:115:20
+
+
+36 ERROR: 10905209 ArkTS Compiler Error
+Error Message: Only UI component syntax can be written here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/pages/SettingsPage.ets:60:11
+
+
+37 ERROR: 10905209 ArkTS Compiler Error
+Error Message: Only UI component syntax can be written here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/toolbar/TopToolbar.ets:268:5
+
+
+38 ERROR: 10905209 ArkTS Compiler Error
+Error Message: Only UI component syntax can be written here. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/panels/ColorPanel.ets:208:5
+
+
+39 ERROR: 10905227 ArkTS Compiler Error
+Error Message: The struct 'Divider' cannot have the same name as the built-in component 'Divider'. At File: D:/vibecoding/beyondtheframe/entry/src/main/ets/components/common/GlassPanel.ets:105:14
+
+
+COMPILE RESULT:FAIL {ERROR:40 WARN:28}
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 7 s 426 ms 
+
+Process finished with exit code -1
